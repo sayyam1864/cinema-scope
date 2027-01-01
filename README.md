@@ -9,6 +9,8 @@
 ![OMDb](https://img.shields.io/badge/Data-OMDb%20API-8C1738)
 ![Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?logo=vercel&logoColor=white)
 
+**[Open the live site](https://cinema-scope-orpin.vercel.app)**
+
 <img src="docs/screenshots/home.jpg" alt="Home page: velvet curtains around a widescreen picture of today's film" width="900">
 
 </div>
